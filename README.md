@@ -32,6 +32,22 @@ The other years:
 | [![2022](images/2022.png)](images/2022.png)<br>**2022**: 836 felt | [![2023](images/2023.png)](images/2023.png)<br>**2023**: 466 felt |
 | [![2025](images/2025.png)](images/2025.png)<br>**2025**: 666 felt | [![2026](images/2026.png)](images/2026.png)<br>**2026**: 337 felt |
 
+## Why I made this
+
+I wanted to see how earthquakes in Taiwan have changed from year to year since 2020. Not as a list of numbers, but on a map, with each one appearing where and when it happened.
+
+In Taiwan, earthquakes and typhoons are the two natural events people talk about most. This project is my way of keeping track of one of them. I will add 2027 and 2028 once those years are over.
+
+These maps are not meant to make Taiwan look like a dangerous place. They show something people here live with, mostly without thinking about it. The same goes for those of us who came from abroad. The first time you feel the ground move, it takes you by surprise. Then, little by little, it becomes part of everyday life.
+
+## 為什麼做這個專案
+
+我想看看從 2020 年以來，台灣的地震每年有什麼變化。不是看一串數字，而是在地圖上，看到每一個地震在什麼時候、什麼地方出現。
+
+在台灣，地震和颱風是大家最常談到的兩種自然現象。這個專案是我持續關注地震的方式。等 2027 年和 2028 年過完，我也會把資料加進來。
+
+做這些地圖，不是要讓人覺得台灣很危險，而是想呈現這裡的人習以為常、平常不太會去想的一件事。對我們這些從國外來的人也一樣：第一次感覺到地面在搖，會嚇一跳，後來就慢慢變成日常生活的一部分。
+
 ## View
 
 Open `docs/index.html` in a browser. The pages are self-contained and work offline.

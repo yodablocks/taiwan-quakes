@@ -14,6 +14,24 @@ Each year plays in 75 seconds. Circle size is magnitude, color is depth. There a
 | 2025 | 666 | 156 | 7 |
 | 2026 | 337 | 084 | 2 |
 
+## Screenshots
+
+April 2024, a few days after the Hualien earthquake, while the animation plays:
+
+![April 2024: aftershocks around Hualien](images/2024-april.png)
+
+Every felt earthquake of 2024, at the end of the year:
+
+![2024: 2182 felt earthquakes](images/2024.png)
+
+The other years:
+
+| | |
+|---|---|
+| [![2020](images/2020.png)](images/2020.png)<br>**2020**: 349 felt | [![2021](images/2021.png)](images/2021.png)<br>**2021**: 496 felt |
+| [![2022](images/2022.png)](images/2022.png)<br>**2022**: 836 felt | [![2023](images/2023.png)](images/2023.png)<br>**2023**: 466 felt |
+| [![2025](images/2025.png)](images/2025.png)<br>**2025**: 666 felt | [![2026](images/2026.png)](images/2026.png)<br>**2026**: 337 felt |
+
 ## View
 
 Open `docs/index.html` in a browser. The pages are self-contained and work offline.

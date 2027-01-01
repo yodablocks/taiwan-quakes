@@ -40,6 +40,10 @@ The CWA numbers an earthquake when its magnitude is 4.0 or more and the shaking 
 - CWA data is kept as published. Number 020 appears twice in 2024, and the 3 April 2024 Hualien earthquake is listed at 7.1.
 - The series starts in 2020 because the CWA changed its intensity scale on 1 January 2020.
 
+## License
+
+The code is under the MIT License. The data and boundaries keep the terms of their sources, below.
+
 ## Sources
 
 - Earthquakes: [Central Weather Administration, Seismological Center](https://scweb.cwa.gov.tw/en-us/earthquake/data), reused under its [open information terms](https://scweb.cwa.gov.tw/en-us/page/intro/82). This project is not endorsed by the CWA.
